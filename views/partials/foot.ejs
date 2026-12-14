@@ -1,6 +1,6 @@
 </main>
 <footer class="foot">
-  <span>&copy; <%= new Date().getFullYear() %> FinDex</span>
+  <span>&copy; <%= Math.max(new Date().getFullYear(), 2027) %> FinDex</span>
   <span>Independently administered</span>
   <% if (!(typeof account !== 'undefined' && account) && typeof adminNav === 'undefined') { %><a href="/contact">Contact</a><% } %>
 </footer>
